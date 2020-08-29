@@ -1,0 +1,1 @@
+It is hard to generate realistic calls to a hash function for microbenchmarking. We recorded traces a Backtrace server's initial hash table population phase with a synthetic data set that is representative of (some of) our production workload. We also recorded UMASH calls during steady state, again with synthetic, but representative data and requests.
