@@ -75,7 +75,10 @@ lot of data, so we only have truncated subsequences of the trace:
   has the last million calls to UMASH functions during the batch
   phase.
 
-During this phase, we only call `umash_full`.
+During this phase, we only call `umash_full`, arguably with an
+off-by-one, since we include NUL terminators in the hashed data.  It
+seems likely that we will fix that off-by-one, and always subtract one
+from the input length, rather than focusing on "odd" input lenghts.
 
 Steady state request processing
 -------------------------------
